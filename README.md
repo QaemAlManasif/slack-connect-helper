@@ -28,4 +28,4 @@ Settings > Apps > Installed apps > **Slack Connect Helper** > Uninstall. Its dat
 
 ## Support
 
-https://qaemdev.com/guides/slack-connect-setup
+[Setup guide](SETUP.md)
