@@ -1,5 +1,7 @@
 # Set up Slack Connect with the Slack Connect Helper
 
+> The latest version of this guide is at **[qaemdev.com/guides/slack-connect-setup](https://qaemdev.com/guides/slack-connect-setup)**.
+
 Slack Connect puts your unread channels and DMs, the messages that mention you, your status and quick messages on the XENEON EDGE. The widget gets its data through the Slack Connect Helper, a free app for Windows, which also holds your Slack sign-in. You install the helper, import the widget, then allow Slack Connect on Slack's own page in your browser.
 
 Widgets you imported before the helpers came out may still say **Qaem Hub** in their messages; they mean this helper.
